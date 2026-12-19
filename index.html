@@ -653,20 +653,26 @@
     <script src="js/simplyCountdown.umd.js"></script>
 
     <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            simplyCountdown('#countdown', {
-                year: 2026,
-                month: 12,
-                day: 19,
-                words: {
-                    days: { root: 'Día', lambda: (root, n) => n > 1 ? root + 's' : root },
-                    hours: { root: 'Hora', lambda: (root, n) => n > 1 ? root + 's' : root },
-                    minutes: { root: 'Minuto', lambda: (root, n) => n > 1 ? root + 's' : root },
-                    seconds: { root: 'Segundo', lambda: (root, n) => n > 1 ? root + 's' : root }
-                },
-            });
-        })
-    </script>
+    document.addEventListener("DOMContentLoaded", function () {
+        simplyCountdown('#countdown', {
+            year: 2026,
+            month: 12,
+            day: 19,
+            hours: 12,     // Hora (formato 24 horas)
+            minutes: 30,   // Minutos
+            seconds: 0,    // Segundos
+
+            words: {
+                days: { root: 'Día', lambda: (root, n) => n > 1 ? root + 's' : root },
+                hours: { root: 'Hora', lambda: (root, n) => n > 1 ? root + 's' : root },
+                minutes: { root: 'Minuto', lambda: (root, n) => n > 1 ? root + 's' : root },
+                seconds: { root: 'Segundo', lambda: (root, n) => n > 1 ? root + 's' : root }
+            }
+        });
+    });
+</script>
+
+
 
     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
 
