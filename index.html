@@ -557,12 +557,13 @@
                     style="--delay: 100ms"><span class="letter" style="--delay: 150ms">r</span class="letter"
                     style="--delay: 200ms"><span class="letter" style="--delay: 250ms">e</span><span class="letter"
                     style="--delay: 300ms">n</span><span class="letter" style="--delay: 350ms">i</span><span
-                    class="letter" style="--delay: 400ms">c</span><span class="letter" style="--delay: 450ms">e</span> <span class="letter"
-                    style="--delay: 500ms">&</span>
+                    class="letter" style="--delay: 400ms">c</span><span class="letter" style="--delay: 450ms">e</span>
+                <span class="letter" style="--delay: 500ms">&</span>
                 <span class="letter" style="--delay: 550ms">B</span><span class="letter"
                     style="--delay: 600ms">r</span><span class="letter" style="--delay: 650ms">a</span><span
                     class="letter" style="--delay: 700ms">y</span><span class="letter"
-                    style="--delay: 750ms">a</span><span class="letter" style="--delay: 800ms">n</span></p>
+                    style="--delay: 750ms">a</span><span class="letter" style="--delay: 800ms">n</span>
+            </p>
         </footer>
 
         <div>
@@ -653,24 +654,24 @@
     <script src="js/simplyCountdown.umd.js"></script>
 
     <script>
-    document.addEventListener("DOMContentLoaded", function () {
-        simplyCountdown('#countdown', {
-            year: 2026,
-            month: 12,
-            day: 19,
-            hours: 12,     // Hora (formato 24 horas)
-            minutes: 30,   // Minutos
-            seconds: 0,    // Segundos
+        document.addEventListener("DOMContentLoaded", function () {
+            simplyCountdown('#countdown', {
+                year: 2026,
+                month: 12,
+                day: 19,
+                hours: 12,     // Hora (formato 24 horas)
+                minutes: 30,   // Minutos
+                seconds: 0,    // Segundos
 
-            words: {
-                days: { root: 'Día', lambda: (root, n) => n > 1 ? root + 's' : root },
-                hours: { root: 'Hora', lambda: (root, n) => n > 1 ? root + 's' : root },
-                minutes: { root: 'Minuto', lambda: (root, n) => n > 1 ? root + 's' : root },
-                seconds: { root: 'Segundo', lambda: (root, n) => n > 1 ? root + 's' : root }
-            }
+                words: {
+                    days: { root: 'Día', lambda: (root, n) => n > 1 ? root + 's' : root },
+                    hours: { root: 'Hora', lambda: (root, n) => n > 1 ? root + 's' : root },
+                    minutes: { root: 'Minuto', lambda: (root, n) => n > 1 ? root + 's' : root },
+                    seconds: { root: 'Segundo', lambda: (root, n) => n > 1 ? root + 's' : root }
+                }
+            });
         });
-    });
-</script>
+    </script>
 
 
 
